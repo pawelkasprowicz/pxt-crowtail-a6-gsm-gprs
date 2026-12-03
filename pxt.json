@@ -1,6 +1,7 @@
 {
     "name": "pxt-crowtail-a6-gsm-gprs",
-    "description": "",
+    "version": "0.1.4",
+    "description": "Crowtail A6 GSM/GPRS for micro:bit V2 - phone calls, SMS and DTMF.",
     "dependencies": {
         "core": "*",
         "radio": "*",
@@ -9,10 +10,8 @@
     "files": [
         "main.blocks",
         "main.ts",
-        "README.md"
-    ],
-    "testFiles": [
-        "test.ts"
+        "README.md",
+        "crowtail-a6.ts"
     ],
     "targetVersions": {
         "target": "9.0.12",
@@ -21,5 +20,5 @@
     "supportedTargets": [
         "microbit"
     ],
-    "preferredEditor": "blocksprj"
+    "preferredEditor": "tsprj"
 }

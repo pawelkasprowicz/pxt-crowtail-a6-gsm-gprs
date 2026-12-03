@@ -1,1 +1,5 @@
-<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="Dr4G,,}j}sb,J6eF9/Kv" x="20" y="20"></block><block type="device_forever" id="c]NWd?N-!v,UnzbmJpjy" x="257" y="20"></block></xml>
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><comment id="YvVA)TfrBNWT{Kb:ak/:" x="0" y="0" w="200" h="120">
+Crowtail A6 GSM/GPRS
+</comment><comment id="3g5MuF?,Z.5%oC+H^e0q" x="0" y="0" w="390" h="120">
+MakeCode extension for BBC micro:bit V2
+</comment><block type="pxt-on-start" id="gwRm)~y(j~*uU|MGG)w@" x="190" y="49"></block></xml>
